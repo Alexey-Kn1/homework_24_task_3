@@ -1,6 +1,8 @@
 # Алексей
 
-> TODO: paste image here
+### Картинка профиля GitHub (дефолтная)
+
+![НЕ ОТОБРАЖАЕТСЯ](default_profile_avatar.png)
 
 1. **Умею**
 2. _Использовать_
